@@ -1,0 +1,6 @@
+{
+  "appId": "com.eyalbeckai.chuga",
+  "appName": "חוגה",
+  "webDir": "www",
+  "android": { "backgroundColor": "#f4e8d2" }
+}
